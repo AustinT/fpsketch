@@ -132,7 +132,22 @@ MIT, see [LICENSE](LICENSE).
 
 ## Citation
 
-If you use `fpsketch` in your work, you can cite this repo or the blog post:
-<https://www.austintripp.ca/blog/2026-08-31-fpsketch/>.
+If you use `fpsketch` in your work, please cite the paper,
+[*fpsketch: GPU-friendly min-max Tanimoto similarity for count fingerprints*](https://arxiv.org/abs/2612.15163):
 
-I will probably follow this up with a paper soon.
+```bibtex
+@misc{tripp2026fpsketch,
+  title         = {fpsketch: {GPU}-friendly min-max {Tanimoto} similarity for count fingerprints},
+  author        = {Tripp, Austin},
+  year          = {2026},
+  eprint        = {2612.15163},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2612.15163},
+  note          = {ML4Molecules workshop}
+}
+```
+
+The code and raw results for the paper are at
+<https://github.com/AustinT/fpsketch-workshop-paper-2026>.
+There is also a [blog post](https://www.austintripp.ca/blog/2026-08-31-fpsketch/)
+introducing the method.
